@@ -1,0 +1,5 @@
+{
+  "name": "Maintenance Record Form",
+  "description": "A responsive maintenance record submission form connected to n8n.",
+  "requestFramePermissions": []
+}
